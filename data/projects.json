@@ -1,5 +1,22 @@
 [
   {
+    "slug": "vinyl-samurai-4",
+    "name": "Vinyl samurai",
+    "base": "—",
+    "status": "ready",
+    "price": 9800,
+    "progress": 100,
+    "hours": 0,
+    "concept": "Простой кастом. Самурай, подсветка, красный.",
+    "materials": [],
+    "tags": [],
+    "cover": "/images/projects/1796402246401-1000034400.png",
+    "gallery": [
+      "/images/projects/1796402246401-1000034400.png"
+    ],
+    "featured": false
+  },
+  {
     "slug": "industrial-2",
     "name": "Industrial cases (small and medium)",
     "base": "—",
