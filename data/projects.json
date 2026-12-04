@@ -1,5 +1,28 @@
 [
   {
+    "slug": "industrial-1-1",
+    "name": "Industrial case",
+    "base": "—",
+    "status": "ready",
+    "price": 7400,
+    "progress": 100,
+    "hours": 16,
+    "concept": "Случайная попытка создать красиво. ",
+    "materials": [],
+    "tags": [
+      "Industrial"
+    ],
+    "cover": "/images/projects/1796400988543-1000000804.png",
+    "gallery": [
+      "/images/projects/1796400988543-1000000804.png",
+      "/images/projects/1796400994933-1000000826.png",
+      "/images/projects/1796401004738-1000000814.png",
+      "/images/projects/1796401014509-1000000802.png",
+      "/images/projects/1796401019309-1000000810.png"
+    ],
+    "featured": false
+  },
+  {
     "slug": "0-001",
     "name": "D-SLAYER",
     "base": "Prime Box Invader Q4 Black",
