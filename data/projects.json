@@ -1,5 +1,27 @@
 [
   {
+    "slug": "industrial-2",
+    "name": "Industrial cases (small and medium)",
+    "base": "—",
+    "status": "ready",
+    "price": null,
+    "progress": 100,
+    "hours": 0,
+    "concept": "",
+    "materials": [],
+    "tags": [],
+    "cover": "/images/projects/1796401838895-1000034399.png",
+    "gallery": [
+      "/images/projects/1796401838895-1000034399.png",
+      "/images/projects/1796401841597-1000034397.png",
+      "/images/projects/1796401844141-1000034393.png",
+      "/images/projects/1796401847116-1000034394.png",
+      "/images/projects/1796401850691-1000034395.png",
+      "/images/projects/1796401854484-1000034396.png"
+    ],
+    "featured": false
+  },
+  {
     "slug": "0-001",
     "name": "D-SLAYER",
     "base": "Prime Box Invader Q4 Black",
